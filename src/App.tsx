@@ -15,7 +15,6 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Skills from "./pages/Skills";
 import Gallery from "./pages/Gallery";
-import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
 import VisitorDashboard from "./pages/VisitorDashboard";
 import Admin from "./pages/Admin";
@@ -118,8 +117,6 @@ export default function App() {
             <Route path="/projects" element={<Projects />} />
             <Route path="/skills" element={<Skills />} />
             <Route path="/gallery" element={<Gallery />} />
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:slug" element={<Blog />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/dashboard" element={<VisitorDashboard />} />
             <Route path="/admin" element={<Admin />} />
