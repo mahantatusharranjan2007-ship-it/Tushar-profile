@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { 
   Menu, X, Sun, Moon, Briefcase, User, Code, 
-  BookOpen, FolderKanban, Phone, Image, Award, LayoutDashboard 
+  FolderKanban, Phone, Image, Award, LayoutDashboard 
 } from "lucide-react";
 
 interface NavbarProps {
@@ -20,7 +20,6 @@ export default function Navbar({ darkMode, setDarkMode, isAdmin }: NavbarProps) 
     { name: "About", path: "/about", icon: User },
     { name: "Projects", path: "/projects", icon: FolderKanban },
     { name: "Skills", path: "/skills", icon: Code },
-    { name: "Blog", path: "/blog", icon: BookOpen },
     { name: "Gallery", path: "/gallery", icon: Image },
     { name: "Metrics", path: "/dashboard", icon: LayoutDashboard },
     { name: "Contact", path: "/contact", icon: Phone },
